@@ -1,0 +1,32 @@
+[
+  {
+    "model": "bakery.product",
+    "pk": 1,
+    "fields": {
+      "name": "Pão francês",
+      "description": "Casquinha crocante e miolo leve. O clássico da padaria, por unidade.",
+      "price": "0.95",
+      "is_active": true
+    }
+  },
+  {
+    "model": "bakery.product",
+    "pk": 2,
+    "fields": {
+      "name": "Pão de queijo",
+      "description": "Dourado por fora e macio por dentro, feito com queijo brasileiro.",
+      "price": "3.50",
+      "is_active": true
+    }
+  },
+  {
+    "model": "bakery.product",
+    "pk": 3,
+    "fields": {
+      "name": "Bolo de laranja",
+      "description": "Fatia de bolo caseiro feito com laranja, ideal para acompanhar o café.",
+      "price": "7.50",
+      "is_active": true
+    }
+  }
+]
